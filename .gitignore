@@ -1,0 +1,20 @@
+# --- Fichiers de configuration de CLion / IntelliJ ---
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# --- Dossiers de build CMake (Debug, Release, etc.) ---
+cmake-build-*/
+
+# --- Fichiers compilés classiques (au cas où) ---
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# --- Fichiers OS ---
+.DS_Store
+Thumbs.db
